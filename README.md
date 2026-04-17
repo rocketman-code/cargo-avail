@@ -98,4 +98,4 @@ match check_name(&client, "my-cool-crate") {
 
 ## License
 
-MIT
+GPLv3. See [LICENSE](LICENSE).
