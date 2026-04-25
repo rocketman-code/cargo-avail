@@ -1,3 +1,4 @@
 /target
-CLAUDE.md
-docs/plans/
+/mutants.out/
+/mutants.out.old/
+/.worktrees/

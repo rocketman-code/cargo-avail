@@ -1,7 +1,7 @@
 # cargo-avail
 
-[![CI](https://github.com/rocketman-code/cargo-avail/actions/workflows/ci.yml/badge.svg)](https://github.com/rocketman-code/cargo-avail/actions/workflows/ci.yml)
-[![crates.io](https://img.shields.io/crates/v/cargo-avail.svg)](https://crates.io/crates/cargo-avail)
+[![Crates.io](https://img.shields.io/crates/v/cargo-avail.svg)](https://crates.io/crates/cargo-avail)
+[![GPLv3 licensed](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
 Check whether crate names are truly available on crates.io.
 
