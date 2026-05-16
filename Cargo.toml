@@ -10,7 +10,7 @@ homepage = "https://github.com/rocketman-code/cargo-avail"
 readme = "README.md"
 keywords = ["crate", "name", "availability", "cargo", "crates-io"]
 categories = ["development-tools::cargo-plugins"]
-exclude = [".claude/", ".github/", "docs/"]
+exclude = [".github/", "docs/"]
 
 [[bin]]
 name = "cargo-avail"
